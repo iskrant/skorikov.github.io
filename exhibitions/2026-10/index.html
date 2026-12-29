@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c1917">
+<link rel="icon" href="data:,"><title>Skorikov · Персональная выставка · Октябрь 2026</title>
+  <script type="module" crossorigin src="./assets/index-Cr5RVYrO.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CnN3oMjS.css">
+</head>
+<body>
+<main id="hall">
+  <div id="status" role="status" data-en="Opening the exhibition…">Открываем выставку…</div>
+  <header>
+    <div class="identity"><div class="brand"><strong>Skorikov</strong><a class="home" data-en="← Gallery" hidden href="../../">← Галерея</a></div><span data-en="Solo exhibition · October&nbsp;2026">Персональная выставка · Октябрь&nbsp;2026</span></div>
+    <nav>
+      <button id="plan" title="План зала" aria-label="План зала" data-label-en="Floor plan"><svg viewBox="0 0 24 24"><path d="M3 5l6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg><span data-en="Map">План</span></button>
+      <button id="catalog" aria-label="Каталог" data-label-en="Catalogue"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span data-en="Catalogue">Каталог</span></button>
+      <button id="help" aria-label="Управление" data-label-en="Controls" title="Управление">?</button>
+    </nav>
+  </header>
+  <div id="stick" aria-label="Движение"><i></i></div>
+  <div id="hint"><span class="desktop"><kbd>W A S D</kbd> <span data-en="Walk　 /　 Hold the left mouse button to look around　 /　">Ходьба　 /　 Зажмите левую кнопку для обзора　 /　</span> </span><span data-en="Select a painting to view it">Нажмите на картину для просмотра</span></div>
+  <button id="entry" title="Ко входу" aria-label="Ко входу" data-label-en="Return to the entrance"><svg viewBox="0 0 24 24"><path d="M10 6V3h10v18H10v-3M3 12h13m-5-5 5 5-5 5"/></svg></button>
+  <button id="focus" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg></button>
+</main>
+<dialog id="info">
+  <div class="bar"><h2 data-en="Controls">Управление</h2><button aria-label="Закрыть" data-label-en="Close" class="close">×</button></div>
+  <p data-en="Use WASD or the arrow keys to walk. Hold the left mouse button and move the mouse to look around as you walk.">Для ходьбы используйте WASD или стрелки. Зажмите левую кнопку мыши и двигайте мышь в сторону, куда хотите посмотреть. Поворачиваться можно и на ходу.</p>
+  <p data-en="On a phone, use the joystick on the left to walk and drag to look around. Tap the floor to move to a spot.">На телефоне перемещайтесь джойстиком слева и осматривайтесь движением пальца. Нажмите на пол, чтобы подойти к выбранному месту.</p>
+  <p data-en="Select a painting to see it up close. Zoom with the mouse wheel or pinch with two fingers. Use the arrow keys to browse. Press Esc to return to the hall.">Нажмите на картину, чтобы рассмотреть её. Приближайте колёсиком или двумя пальцами. Стрелки переключают работы, Esc возвращает в зал.</p>
+  <p data-en="The exhibition was reconstructed from footage taken in October 2026. Dimensions are approximate.">Выставка реконструирована по съёмке октября 2026 года. Масштаб приблизительный.</p>
+</dialog>
+<dialog id="map">
+  <div class="bar"><h2 data-en="Floor plan">План зала</h2><button aria-label="Закрыть" data-label-en="Close" class="close">×</button></div>
+  <canvas id="floor" width="1020" height="840" aria-label="План с отметками картин" data-label-en="Floor plan with paintings"></canvas>
+  <p data-en="Select a painting or a point on the map. Dashed lines mark estimated positions.">Выберите картину или точку на плане. Пунктиром отмечены предполагаемые места.</p>
+</dialog>
+<dialog id="list">
+  <div class="bar"><h2><span data-en="Catalogue">Каталог</span> <small></small></h2><a class="home" data-en="← Gallery" hidden href="../../">← Галерея</a><button aria-label="Закрыть" data-label-en="Close" class="close">×</button></div>
+  <div id="grid"></div>
+</dialog>
+<dialog id="detail">
+  <div id="zoom"></div>
+  <div class="bar"><button id="back" data-en="← Back">← Назад</button><div id="parts"></div><button class="close" aria-label="Закрыть" data-label-en="Close">×</button></div>
+  <div id="scale"><button id="plus" aria-label="Приблизить" data-label-en="Zoom in">+</button><button id="reset" aria-label="Вписать" data-label-en="Fit to screen">⛶</button><button id="minus" aria-label="Отдалить" data-label-en="Zoom out">−</button></div>
+  <footer><div><h2 id="title"></h2><div id="meta"></div></div>
+    <div class="pager"><button id="prev" aria-label="Предыдущая" data-label-en="Previous">←</button><span id="counter"></span><button id="next" aria-label="Следующая" data-label-en="Next">→</button></div>
+  </footer>
+</dialog>
+</body></html>
+
